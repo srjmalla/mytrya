@@ -26,7 +26,7 @@ const BUILDS = [
 ];
 
 export default function Home() {
-  const [lead, ...rest] = ["support-agent-platform", "offscript", "nepse-copilot"]
+  const [lead, ...rest] = ["support-agent-platform", "team-operating-system", "offscript", "nepse-copilot"]
     .map((s) => WORK.find((w) => w.slug === s))
     .filter((w): w is (typeof WORK)[number] => Boolean(w));
 

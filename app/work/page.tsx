@@ -8,7 +8,7 @@ import { meta, breadcrumbs } from "../lib/meta";
 export const metadata = meta({
   title: "Work: AI running in real businesses today",
   description:
-    "Systems built and looked after by Mytrya Intelligence: an AI support employee, a rehearsal partner for actors, an investing assistant, an app that reads your books aloud, and internal tools.",
+    "Systems built and looked after by Mytrya Intelligence: an AI support employee, a remote team's internal operating system, a rehearsal partner for actors, an investing assistant, an app that reads your books aloud, and internal tools.",
   path: "/work",
 });
 
