@@ -56,6 +56,35 @@ export const WORK: Work[] = [
     now: "In production. On tickets a person reviews each reply before it goes out; on chat it answers customers directly. It learns from the replies the team actually sends, and a person approves each lesson before it is used. The client isn't named and its figures aren't published.",
   },
   {
+    slug: "team-operating-system",
+    name: "Team operating system",
+    line: "One sign-in for a remote team's leave, stand-ups, goals and internal apps",
+    summary:
+      "A software company with people spread across five time zones ran its day-to-day in chat threads and spreadsheets: who was on leave, who would miss the stand-up, and whether each team was on track. Mytrya built one internal home for it. Everyone signs in with their work account and lands on a board for today. Leave requests follow the company's own rules, each team's goals sit next to the month's actual numbers, and the company's other internal apps, including its AI support employee, open from the same sign-in.",
+    origin: "Client work",
+    status: "In production",
+    year: "2026",
+    seoTitle: "Team operating system: one home for a remote team",
+    metaDescription:
+      "Case study: an internal home for a remote software team, with leave that follows the company's rules, a daily stand-up board, team goals beside real numbers, and one sign-in for every internal app. Built by Mytrya Intelligence.",
+    published: "2026-12-15",
+    updated: "2026-12-15",
+    problem: [
+      "Leave was asked for in a chat channel. Nobody could say how many days someone had left, whether a request came with enough notice, or who would be missing from tomorrow's stand-up.",
+      "Each team tracked its goals in its own spreadsheet, in its own format. Comparing them meant opening four files, and the numbers were often a month old.",
+      "Every internal tool had its own login, so adding or removing a person meant visiting each one.",
+    ],
+    does: [
+      "Opens on a board for today: who is in, who is out, and the time in every office",
+      "Takes leave requests, applies the notice and allowance rules, and flags exceptions to the manager",
+      "Keeps a year of past leave, imported from the old chat channel",
+      "Shows each team's goals next to the month's actual numbers, some filled in automatically from the support desk",
+      "Lets teams agree new goals in the open, with drafts, questions and concerns on each one",
+      "Gives one sign-in to the other internal apps, and lets an admin choose who sees which",
+    ],
+    now: "In production and used by the whole team every day. It started with leave and has grown a module at a time since. The client isn't named and its figures aren't published.",
+  },
+  {
     slug: "offscript",
     name: "offScript",
     line: "A rehearsal partner for actors that reads the other parts and listens to yours",
